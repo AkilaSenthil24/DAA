@@ -1,0 +1,6 @@
+{
+  "name": "Dynamic Skill-Based Job Match-Maker",
+  "description": "An advanced algorithmic platform matching candidates and jobs using Graph Bipartite Matching and Greedy Ranking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
